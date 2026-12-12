@@ -4,7 +4,7 @@ import requests
 from playwright.sync_api import sync_playwright
 
 URL = "https://www.fansale.de/en/event/malcolm-todd-do-that-again-tour-columbiahalle-22115205/"
-MAX_PRICE = 200.0
+MAX_PRICE = 95.0
 USER_ID = "805706781103489064"
 WEBHOOK_URL = os.environ["DISCORD_WEBHOOK"]
 
